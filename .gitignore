@@ -1,0 +1,22 @@
+experiments/
+models/
+mmwave_models/Point_models/mamba_models
+
+# Large local dataset (50 GB LMDB files)
+m4human/
+
+# Generated visualization / evaluation outputs
+vis_depth/
+*.log
+data11_log_cali.txt
+
+# Trained model weights
+*.pth
+*.pt
+*.ckpt
+
+# Python / PyCharm local files
+__pycache__/
+*.py[cod]
+.idea/
+.vscode/
