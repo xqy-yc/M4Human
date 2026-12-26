@@ -5,6 +5,9 @@ mmwave_models/Point_models/mamba_models
 # Large local dataset (50 GB LMDB files)
 m4human/
 
+# TMR feature cache
+tmr_cache/
+
 # Generated visualization / evaluation outputs
 vis_depth/
 *.log
